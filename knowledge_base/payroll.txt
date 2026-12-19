@@ -1,0 +1,22 @@
+APPLICATION: PAYROLL
+CATEGORY: Salary and Payroll Management
+
+ISSUE: Incorrect Salary
+
+1. Verify the salary slip for the current month.
+2. Check attendance and leave records.
+3. Verify deductions and reimbursements.
+4. Contact the payroll department for salary corrections.
+
+ISSUE: Payslip Not Available
+
+1. Verify the selected payroll month.
+2. Refresh the payroll dashboard.
+3. Check whether payroll processing is complete.
+4. Contact payroll support if the payslip remains unavailable.
+
+ISSUE: Bank Account Details Incorrect
+
+1. Verify the registered bank details.
+2. Do not share banking passwords or OTPs.
+3. Contact authorized payroll support to request a correction.

@@ -1,0 +1,25 @@
+APPLICATION: HRMS
+CATEGORY: Human Resource Management
+
+ISSUE: Login Failure
+
+If an employee cannot log in to HRMS:
+1. Verify the employee username.
+2. Check whether Caps Lock is enabled.
+3. Use the Forgot Password option.
+4. Contact HR IT support if the account remains locked.
+
+ISSUE: Attendance Not Updated
+
+If attendance is not reflected:
+1. Verify that attendance was submitted.
+2. Check the attendance date.
+3. Refresh the attendance dashboard.
+4. Contact HR support if the attendance record remains missing.
+
+ISSUE: Leave Application Failure
+
+1. Verify available leave balance.
+2. Check the leave dates.
+3. Confirm that mandatory fields are completed.
+4. Contact HR support if submission continues to fail.

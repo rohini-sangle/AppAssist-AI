@@ -1,0 +1,23 @@
+APPLICATION: ERP
+CATEGORY: Enterprise Resource Planning
+
+ISSUE: Inventory Mismatch
+
+1. Verify the product ID.
+2. Check the latest inventory transaction.
+3. Review stock adjustment records.
+4. Contact inventory administration if the mismatch continues.
+
+ISSUE: Purchase Order Failure
+
+1. Verify the purchase order details.
+2. Check mandatory fields.
+3. Verify approval status.
+4. Contact ERP support if the order cannot be submitted.
+
+ISSUE: ERP Application Not Loading
+
+1. Verify network connectivity.
+2. Refresh the application.
+3. Clear browser cache.
+4. Contact IT support if the issue continues.
