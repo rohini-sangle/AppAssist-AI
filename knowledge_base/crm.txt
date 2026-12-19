@@ -1,0 +1,23 @@
+APPLICATION: CRM
+CATEGORY: Customer Relationship Management
+
+ISSUE: CRM Login Failure
+
+1. Verify the registered username.
+2. Reset the password if necessary.
+3. Check whether the account is active.
+4. Contact IT support if login still fails.
+
+ISSUE: Customer Record Missing
+
+1. Search using the customer ID.
+2. Verify the search filters.
+3. Check whether the record is archived.
+4. Contact CRM administration if the record cannot be found.
+
+ISSUE: CRM Page Not Loading
+
+1. Refresh the browser.
+2. Clear browser cache.
+3. Verify network connectivity.
+4. Contact IT support if the problem continues.
