@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AppAssist AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>AppAssist AI</h1>
+
+        <p>Enterprise IT Support Assistant</p>
+
+    </header>
+
+
+    <main>
+
+        <section class="card">
+
+            <h2>Submit IT Support Ticket</h2>
+
+            <textarea
+                id="ticketInput"
+                placeholder="Describe your application issue..."
+            ></textarea>
+
+            <button onclick="submitTicket()">
+                Analyze Ticket
+            </button>
+
+            <div id="result"></div>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Upload Support Document</h2>
+
+            <input
+                type="file"
+                id="documentInput"
+                accept=".pdf,.txt,.docx"
+            >
+
+            <button onclick="uploadDocument()">
+                Upload Document
+            </button>
+
+            <p id="uploadResult"></p>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Support Analytics</h2>
+
+            <button onclick="loadAnalytics()">
+                Refresh Analytics
+            </button>
+
+            <div id="analytics"></div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
